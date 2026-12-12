@@ -100,7 +100,7 @@ article > h2 {
     font-size: 19px;
     color: #666;
     line-height: 1.5;
-    margin: 0 auto 15px;
+    margin: 0 auto 0px;
     max-width: 850px;
 }
 
@@ -112,7 +112,7 @@ article > h2 {
     letter-spacing: 0.5px;
     border-bottom: 1px solid #ddd;
     padding-bottom: 18px;
-    margin: 0 auto 25px;
+    margin: 0 auto 0px;
     max-width: 850px;
 }
 
